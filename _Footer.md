@@ -1,0 +1,1 @@
+[Copyright © 2022 HaoHaa](https://haohaa.com/). All rights reserved.
